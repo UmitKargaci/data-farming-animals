@@ -13,4 +13,10 @@ class Chicken(Animal):
         """Cinsiyete göre ses döndürür"""
         if self.gender == "female":
             return "cluck cluck"
-        return "cock-a-doodle-do"
+        return "cock-a-doodle-doo"
+
+    def feed(self):
+        """Besler, dişiyse 2 yumueta üretir"""
+        super().feed()
+        if self.gender == "female":
+            self.eggs += 2

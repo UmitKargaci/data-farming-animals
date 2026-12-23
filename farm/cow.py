@@ -11,3 +11,8 @@ class Cow(Animal):
     def talk(self):
         """İneğin sesini döndürür"""
         return "moo"
+
+    def feed(self):
+        """Besler ve 2 litre süt üretir"""
+        super().feed()
+        self.milk += 2
